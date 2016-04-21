@@ -7,7 +7,7 @@
 * [Geoinquietos](http://geoinquietos.org/)
 * [OpenStreetMap](http://www.openstreetmap.es/)
 
-## Proyectos de interes
+## Proyectos de interés
 
 * [catastro2postgis](https://github.com/oscarfonts/catastro2postgis)
 * [Cat2Osm2](http://wiki.openstreetmap.org/wiki/ES:Cat2Osm2)
